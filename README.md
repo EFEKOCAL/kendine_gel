@@ -1,6 +1,6 @@
 # Kendine Gel
 
-**Canlı site: [efekocal.github.io/kendine-gel](https://efekocal.github.io/kendine-gel/)**
+**Canlı site: [efekocal.github.io/kendine-gel](https://efekocal.github.io/kendine_gel/)**
 
 Odak kaydığında, bulunduğun duruma (Seviye 1–4) ve ortama (ev, yurt, okul, kütüphane) göre kaynaklı bir müdahale önerir. Seçtiğin müdahaleden sonra küçük bir başlangıç göreviyle bir odak bloğu başlatırsın. Blok sonunda bloğun ne kadarının gerçekten odaklı geçtiğini işaretlersin; net süre buna göre hesaplanır. Blok sırasında dikkatin dağıldığında tek dokunuşla neyin çektiğini kaydedebilirsin.
 
